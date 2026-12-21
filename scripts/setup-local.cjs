@@ -1,0 +1,10 @@
+// Generate credentials only on the machine running this project.
+const fs = require('node:fs')
+const path = require('node:path')
+const crypto = require('node:crypto')
+const dir = path.resolve(__dirname, '..')
+const config = fs.readFileSync(path.join(dir,'.env.example'),'utf8')
+  .replace(/^ADMIN_PASSWORD=.*$/m,'ADMIN_PASSWORD=Ix9!'+crypto.randomBytes(20).toString('hex'))
+  .replace(/^MAILBOX_ENCRYPTION_KEY=.*$/m,'MAILBOX_ENCRYPTION_KEY='+crypto.randomBytes(32).toString('base64'))
+fs.writeFileSync(path.join(dir,'.env'),config,{flag:'wx',mode:0o600})
+console.log('Created .env. Read ADMIN_EMAIL and ADMIN_PASSWORD locally. Never share this file.')
