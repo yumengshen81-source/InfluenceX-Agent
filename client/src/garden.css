@@ -1,0 +1,54 @@
+
+:root{--bg-primary:#f8f3eb;--bg-secondary:#fffcf5;--bg-card:#fffdf8ed;--bg-card-hover:#f7e6dd;--bg-input:#fffdf8db;--border:#57463226;--border-light:#99796963;--text-primary:#233f39;--text-secondary:#49584e;--text-muted:#646659;--accent:#90475c;--accent-hover:#77364a;--accent-light:#f3d8da;--success:#22664e;--warning:#905318;--danger:#a92e42;--info:#365e80;--gradient-1:linear-gradient(115deg,#244d45,#416658);--gradient-2:linear-gradient(115deg,#46735e,#63997d);--gradient-3:linear-gradient(120deg,#a45e69,#a8425a);--shadow:0 8px 30px #3a211511;--shadow-lg:0 16px 54px #26140626;--radius:21px;--radius-lg:28px;--radius-sm:12px}
+body{margin:0;background:#c6c6ab;color:var(--text-primary);font-family:"Segoe UI","Microsoft YaHei",sans-serif}
+body:before{content:"";position:fixed;inset:0;background:url('./garden.png') 62% center/cover;z-index:-1}
+.meadow,.meadow *{box-sizing:border-box;margin:0}
+.meadow{width:min(91%,1390px);margin:auto;min-height:100svh;display:flex;flex-direction:column;padding:clamp(16px,3vh,38px) 0;gap:30px}
+.meadow a{text-decoration:none;color:inherit;transition:transform .2s,background .2s}
+.meadow a:hover{transform:translateY(-2px);text-decoration:underline}
+.meadow header,.meadow article,.meadow footer>div,.auth-container,.sidebar,.main-content,.app-layout .card,.stat-card{
+background:linear-gradient(115deg,#fffdf2cf,#fff9ed9c);border:1px solid #fffef1b8;box-shadow:inset 0 1px #ffffff83,0 12px 42px #2b1a1621;backdrop-filter:blur(22px) saturate(120%);-webkit-backdrop-filter:blur(22px) saturate(120%);border-radius:26px}
+.meadow header,.meadow nav,.meadow strong,.meadow article>div{display:flex;align-items:center;gap:14px}
+.meadow header{justify-content:space-between;padding:12px 16px 12px 26px;border-radius:40px}
+.meadow strong,.auth-logo h1,.sidebar-logo h1{font: bold 27px Georgia,serif;letter-spacing:-1px}
+.meadow i{font:32px Georgia;color:#9b4d5b}
+.meadow nav{gap:28px;font-size:14px}
+.meadow nav a:last-child,.meadow article a{border-radius:32px;background:#fff9ef9c;padding:12px 24px;font-weight:600;border:1px solid #fff9}
+.meadow section{flex:1;display:flex;align-items:center}
+.meadow article{padding:clamp(28px,3.7vw,65px);background:linear-gradient(122deg,#fff8e6d6,#f6e6de91);border-radius:36px}
+.meadow small{font:600 12px Georgia;letter-spacing:2px;color:#724152}
+.meadow h1{font:600 clamp(38px,4.25vw,72px)/1.28 "Songti SC",SimSun,serif;letter-spacing:-.035em;margin:24px 0 16px}
+.meadow em{font-style:normal;color:#8b4353}
+.meadow p{font-size:16px;line-height:1.8}
+.meadow article>div{margin-top:28px;font-size:15px}
+.meadow article a:first-child,.btn.btn-primary,.nav-item.active{background:#23493f;color:white;border-color:transparent;box-shadow:0 4px 14px #1e382b24}
+.meadow article a:first-child:hover,.btn.btn-primary:hover{background:#345f50}
+.meadow footer{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.meadow footer>div{padding:22px;background:#ffe3e0c9}
+.meadow footer>div:nth-child(2){background:#e7eddfc9}
+.meadow footer>div:nth-child(3){background:#fff1cac9}
+.meadow footer>div:nth-child(4){background:#e3ecf5c9}
+.meadow b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#fff9;font-size:21px}
+.meadow h2{display:inline;margin-left:12px;font-size:18px}
+.meadow footer p{margin-top:10px;font-size:14px}
+.auth-page{background:transparent;padding:36px 8%;justify-content:flex-start}
+.auth-container{background:#fff9eada;padding:32px}
+.auth-card{background:#fffdfa75;box-shadow:none;border:1px solid #fff;padding:22px}
+.auth-logo-icon,.sidebar-logo>span:first-child{font-size:0}
+.auth-logo-icon:before,.sidebar-logo>span:first-child:before{content:"✽";font:32px Georgia;color:var(--accent)}
+.auth-logo h1{font-size:36px}
+.app-layout{background:#24392b24}
+.sidebar{background:#fff8e8eb}
+.main-wrapper{min-width:0;padding:16px;gap:12px}
+.main-content{min-width:0;background:#fffaf0d9}
+.app-layout .card{background:#fffdf7cf;box-shadow:var(--shadow)}
+.stat-card:nth-child(4n+1){background:#f8e2dddc}
+.stat-card:nth-child(4n+2){background:#dcebe1dc}
+.stat-card:nth-child(4n+3){background:#ffefd0dc}
+.stat-card:nth-child(4n){background:#e4e9f4dc}
+.nav-item,.btn{border-radius:14px}
+.sidebar-user-menu,.modal,.dropdown-menu{background:#fffcf5}
+.form-input:focus{border-color:#90586c;box-shadow:0 0 0 3px #b3697b26}
+@media(min-width:769px){.sidebar{top:16px;left:14px;height:calc(100vh - 32px);width:246px}}
+@media(max-width:960px){.meadow footer{grid-template-columns:1fr 1fr}.meadow nav a:not(:last-child){display:none}}
+@media(max-width:768px){.main-wrapper{padding:8px}.auth-page{padding:18px;justify-content:center}.auth-container{padding:20px}.meadow{gap:20px}.meadow header{padding:8px 12px}.meadow strong{font-size:21px;gap:6px}.meadow article{width:100%;padding:26px 20px}.meadow h1{font-size:8.2vw}.meadow article a,.meadow nav a:last-child{padding:11px 14px;font-size:13px}.meadow article>div{gap:8px;flex-wrap:wrap}.meadow p{font-size:14px}.meadow footer{gap:10px}.meadow footer>div{padding:14px}.meadow h2{font-size:15px;margin-left:6px}.meadow footer p{font-size:13px}.meadow small{letter-spacing:1px}.meadow section{padding-top:12vh}body:before{background-position:76% center}}
